@@ -493,9 +493,3 @@ This project demonstrates:
 - ✅ Real-world problem solving
 
 ---
-
-**Author**: Itachi  
-**Purpose**: System Design Interview Preparation  
-**Date**: 2025
-
-**Note**: This is an in-memory implementation for demonstration purposes. For production, integrate with a persistent database and add REST API endpoints.
